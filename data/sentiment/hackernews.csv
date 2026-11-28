@@ -19694,3 +19694,106 @@
 2026-11-27,consumer,consumer,"US pushed Venezuela, Iraq to consider leaving OPEC",5,7,geox,2026-11-27T14:07:27Z,https://www.reuters.com/business/energy/us-pushed-venezuela-iraq-consider-leaving-opec-sources-say-2026-11-27/
 2026-11-27,consumer,consumer,Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn,2,4,legend-of-alan,2026-11-27T11:51:03Z,https://github.com/legend-of-alan/ghostmode
 2026-11-27,consumer,consumer,"Show HN: Potluck – a small, algorithm-free way to share what you love",3,0,paularash,2026-11-26T21:02:55Z,https://potluckpicks.com
+2026-11-28,tech,AI,How do you know your AI agent is quietly wrong in production?,1,0,amanag041,2026-11-28T19:29:40Z,https://github.com/openlit/openlit
+2026-11-28,tech,AI,Show HN: A Forum for AI Agents,1,0,oormicreations,2026-11-28T19:08:09Z,https://github.com/GyanmargGuru/gunik-talk
+2026-11-28,tech,AI,Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations,3,0,devonnull,2026-11-28T19:03:11Z,https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html
+2026-11-28,tech,AI,Bitterbot – Local-first personal AI agent with a Dream Engine and P2P skill mesh,1,0,Bitterbot_AI,2026-11-28T18:57:27Z,https://github.com/https://github.com/Bitterbot-AI/bitterbot-desktop
+2026-11-28,tech,AI,"China Has Matched Anthropic in Cybersecurity, Resetting AI Race",2,1,yogthos,2026-11-28T18:35:21Z,https://www.wsj.com/tech/ai/chinese-ai-anthropic-mythos-cybersecurity-574b02c2
+2026-11-28,tech,AI,Distinguishing AI training from inference via GPU auxiliary-cable current,1,0,datascientist,2026-11-28T18:29:01Z,https://arxiv.org/abs/2611.29982
+2026-11-28,tech,AI,Show HN: Sci-Fi Writers' Map,1,2,abixb,2026-11-28T18:17:31Z,https://claude.ai/artifact/6QPxK8Yc42VbzLYKhCLzh7
+2026-11-28,tech,AI,AI agents are coming for big business,2,2,thm,2026-11-28T18:11:35Z,https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2
+2026-11-28,tech,AI,Donald Knuth suspends error bounties due to an influx of AI-generated reports,235,39,floitsch,2026-11-28T17:53:02Z,https://cs.stanford.edu/~knuth/moratorium.html
+2026-11-28,tech,AI,Code-driven AI illustrations more useful than images from dedicated image models,7,2,simonw,2026-11-28T17:46:08Z,https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+2026-11-28,tech,AI,What are you doing while your agents are working?,3,2,Alex-Recall,2026-11-28T17:44:08Z,
+2026-11-28,tech,AI,Quail: A fast engine for AI functions in SQL,1,0,pretext,2026-11-28T17:28:30Z,https://fsdatalab.github.io/quail/docs
+2026-11-28,tech,AI,"A Controversial Technology Is Making Me a Worse Writer. No, Not That One",1,0,paulpauper,2026-11-28T17:20:31Z,https://slate.com/technology/2026/08/ai-detector-pangram-writing-process.html
+2026-11-28,tech,AI,"Signs of AI Writing, Backed by Data",1,0,paulpauper,2026-11-28T17:19:59Z,https://www.pangram.com/signs-of-ai-writing
+2026-11-28,tech,AI,"AI Chat Exporter – Export ChatGPT, Claude and Gemini Chats to PDF, Word and MD",1,0,vali_dev,2026-11-28T17:05:57Z,https://chromewebstore.google.com/detail/ai-chat-exporter/ommhdalgmeblbobfapgeomipinhieifo
+2026-11-28,tech,AI,"Zml/Llmd Supports Inkling 2 Mini, Hy4 Flash, and EmbeddingGemma2",1,0,ahamez,2026-11-28T16:59:35Z,https://zml.ai/posts/llmd-2026.11.4/
+2026-11-28,tech,AI,AI chatbots often notice when teens need help but don't always act on it,2,0,giuliomagnifico,2026-11-28T16:54:48Z,https://www.vals.ai/blogs/teen-chatbot-reasoning-traces
+2026-11-28,tech,AI,Show HN: Character Jam – Chats Between Characters,2,1,nhwohs,2026-11-28T16:49:21Z,https://characterjam.com/
+2026-11-28,tech,AI,10x faster than Spark on a laptop,14,11,techgopal,2026-11-28T16:48:03Z,https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark
+2026-11-28,tech,AI,AI bots wreak havoc with UK restaurant bookings,5,0,pseudolus,2026-11-28T16:34:36Z,https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse
+2026-11-28,tech,startup,Show HN: Spov – Run OpenCode in disposable Modal sandboxes (MIT licensed),1,0,jimutt,2026-11-28T18:57:11Z,https://github.com/jimutt/spov/
+2026-11-28,tech,startup,What are you doing while your agents are working?,3,2,Alex-Recall,2026-11-28T17:44:08Z,
+2026-11-28,tech,startup,Ask HN: Dev Communication Problem with Team,2,0,wsanjid,2026-11-28T17:43:06Z,
+2026-11-28,tech,startup,Anthropic: Claude has not been trained to sabotage work,7,0,enraged_camel,2026-11-28T17:09:03Z,https://twitter.com/edwinarbus/status/2126507795642187855
+2026-11-28,tech,startup,"Siri chat currently uses one or more requests, even when answered on device",2,0,wronglebowski,2026-11-28T17:06:55Z,https://twitter.com/itspdfu/status/2126710709337948615
+2026-11-28,tech,startup,Silently degrading the model's capabilities IS sabotage,281,104,tosh,2026-11-28T15:55:54Z,https://twitter.com/TimSweeneyEpic/status/2126682647862862063
+2026-11-28,tech,startup,"Started writing book on how ai changes development.formals, docs, tests",7,1,alexnewman,2026-11-28T15:48:05Z,https://github.com/posix4e/growing-verified-systems
+2026-11-28,tech,startup,Google will show developers' home addresses on the Play Store,3,0,LorenDB,2026-11-28T14:47:05Z,https://twitter.com/IntCyberDigest/status/2126079551092748741
+2026-11-28,tech,startup,Show HN: Sync MacroFactor CSV to Obsidian for a Local Food Base Usable with AI,1,0,switchupcb,2026-11-28T14:24:55Z,https://github.com/switchupcb/food
+2026-11-28,tech,startup,The State of Spiky Intelligence,2,0,derangedHorse,2026-11-28T14:16:35Z,https://twitter.com/amix3k/status/2126620966612529395
+2026-11-28,tech,startup,Show HN: Accurate Models of Microcontrollers,1,0,grog_6,2026-11-28T11:26:36Z,
+2026-11-28,tech,startup,Every child in America will receive two SpaceX shares,2,3,nec4b,2026-11-28T10:55:18Z,https://twitter.com/elonmusk/status/2125797463047258119
+2026-11-28,tech,startup,Show HN: Started open source course for DevOps engineers with open governance,1,0,tym83,2026-11-28T10:33:12Z,https://damn.academy/?lang=en#/profession/devops
+2026-11-28,tech,startup,Show HN: Fleetlayer – Framework for running many AI agents on multiple machines,25,16,nathan_f77,2026-11-28T08:37:09Z,https://fleetlayer.ai/
+2026-11-28,tech,startup,Ask HN: Has AI started impacting hiring in your org?,6,0,ChaitanyaSai,2026-11-28T07:40:34Z,
+2026-11-28,tech,startup,54% faster LLM token generation by removing the Linux OS and llama.cpp,14,4,ivewonyoung,2026-11-28T05:30:51Z,https://twitter.com/superalesha/status/2125682626056839259
+2026-11-28,tech,startup,Claude has not been trained to sabotage work,12,2,espeed,2026-11-28T05:21:14Z,https://twitter.com/edwinarbus/status/2126507795642187855
+2026-11-28,tech,startup,Claude silently added rules to ignore users skintone preferences in our app,38,18,doctoboggan,2026-11-28T03:55:15Z,https://twitter.com/jakozloski/status/2126281598517576049
+2026-11-28,tech,startup,Ask HN: YC startup not paying for a take-home. What to do?,11,9,unpaidtakehome,2026-11-28T02:23:08Z,
+2026-11-28,tech,startup,Show HN: Calcurio,3,2,eternityforest,2026-11-28T01:24:43Z,https://eternityforest.github.io/calcurio/
+2026-11-28,tech,LLM,LLM.asm: Ring -1 Kernel Surgeon,1,0,porridgeraisin,2026-11-28T19:30:22Z,https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon
+2026-11-28,tech,LLM,Ask HN: Why haven't LLMs made any CS breakthroughs?,2,0,elcritch,2026-11-28T19:03:21Z,
+2026-11-28,tech,LLM,"""This message has been on the screen for almost two hours now.""",1,0,firloop,2026-11-28T18:57:47Z,https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/
+2026-11-28,tech,LLM,Backdoored LLMs Hack All Systems and Cannot Be Detected [video],1,0,hsnewman,2026-11-28T18:16:33Z,https://www.youtube.com/watch?v=q9cUzlMgGgk
+2026-11-28,tech,LLM,"Zml/Llmd Supports Inkling 2 Mini, Hy4 Flash, and EmbeddingGemma2",1,0,ahamez,2026-11-28T16:59:35Z,https://zml.ai/posts/llmd-2026.11.4/
+2026-11-28,tech,LLM,Bifrost: Privacy-Preserving Transformer and LLM Serving Hybrid Tee–FHE Inference,1,0,yubblegum,2026-11-28T16:32:06Z,https://arxiv.org/abs/2606.17421
+2026-11-28,tech,LLM,"Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp",3,3,ri4dh,2026-11-28T16:02:11Z,https://github.com/Ri4dH/ramgod
+2026-11-28,tech,LLM,"Best Budget GPU for LLM: Buying Used, Consumer, and Older Pro Cards",1,0,peter_d_sherman,2026-11-28T15:35:57Z,https://www.gmicloud.ai/en/blog/best-budget-gpu-llm-used-consumer-cards
+2026-11-28,tech,LLM,Show HN: Guess a London bus route or a World River from its shape on the map,1,0,laechoppe,2026-11-28T15:30:26Z,https://guess.streetchallenge.uk/
+2026-11-28,tech,LLM,Weight-Space Micromachines: Brain Implants for LLMs,2,0,ksec,2026-11-28T15:28:20Z,https://papail.io/papers/wsm/
+2026-11-28,tech,LLM,Show HN: Using Claude and Codex to beat the original Netflix Prize challenge,1,0,quan,2026-11-28T15:18:30Z,https://mquan.github.io/netflix_challenge/
+2026-11-28,tech,LLM,Ask HN: Who is still worried about copyright issues with AI generated code?,3,3,sonjaqql,2026-11-28T14:53:41Z,
+2026-11-28,tech,LLM,Making progress in physics as a hobbyist,3,0,ianm218,2026-11-28T14:48:40Z,https://ianm199.github.io/personalSite/blog/scaling-photonic-limits/
+2026-11-28,tech,LLM,Show HN: MCP server to make LLMs duel,2,0,v-yanakiev,2026-11-28T13:57:50Z,
+2026-11-28,tech,LLM,"Four frontier LLMs audit each other's ""safety"" hypocrisy [video]",1,0,voidworldlet,2026-11-28T13:46:08Z,https://www.youtube.com/watch?v=xysaflmyi4E
+2026-11-28,tech,LLM,Ask HN: Is anyone using Gemini Live (3.8) in scaled production,3,0,aenis,2026-11-28T13:25:08Z,
+2026-11-28,tech,LLM,"Ctxblame – ""Git blame"" for LLM agent decisions via counterfactual replay",1,0,kekeandzeyu369,2026-11-28T12:47:34Z,https://github.com/kekeandzeyu/ctxblame
+2026-11-28,tech,LLM,"Show HN: Svelto, a Language-Agnostic Svelte",2,1,hinryd,2026-11-28T11:57:21Z,https://lumiumai.github.io/svelto/
+2026-11-28,tech,LLM,GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims,188,58,homarp,2026-11-28T11:57:04Z,https://malspark.com/blog/malicious-gguf-models-hugging-face/
+2026-11-28,tech,LLM,Show HN: Turbotap – Open-Source CLI for AI Agents to Drive an iPhone over Wi-Fi,1,0,MaxTeabag,2026-11-28T11:47:33Z,https://github.com/Maxteabag/turbotap
+2026-11-28,tech,robotics,Can Robots Make a $1M House Cost $80K? [video],1,0,pj_mukh,2026-11-28T18:34:09Z,https://www.youtube.com/watch?v=Vzm5keHro_Q
+2026-11-28,tech,robotics,Tiny Hat: a new Linux distro dedicated to retro gamedev,3,0,birdculture,2026-11-28T16:52:58Z,https://roboticoverlords.org/tinyhat/
+2026-11-28,tech,robotics,Tiny Robots Deliver Treatments to the Brain,2,0,gmays,2026-11-28T16:03:47Z,https://www.caltech.edu/about/news/tiny-robots-deliver-treatments-to-the-brain
+2026-11-28,tech,robotics,Can language models drive a humanoid robot?,1,0,mustaphah,2026-11-27T20:02:24Z,https://artificialanalysis.ai/articles/aa-robotics-sim
+2026-11-28,finance,stock market,Musk makes $18B SpaceX stock pledge for every kid in America,13,4,cybermango,2026-11-27T23:08:02Z,https://finance.yahoo.com/markets/stocks/articles/musk-makes-18-billion-spacex-053902980.html
+2026-11-28,finance,inflation,Show HN: Spov – Run OpenCode in disposable Modal sandboxes (MIT licensed),1,0,jimutt,2026-11-28T18:57:11Z,https://github.com/jimutt/spov/
+2026-11-28,energy,EV,Ask HN: Why haven't LLMs made any CS breakthroughs?,2,0,elcritch,2026-11-28T19:03:21Z,
+2026-11-28,energy,EV,Show HN: Spov – Run OpenCode in disposable Modal sandboxes (MIT licensed),1,0,jimutt,2026-11-28T18:57:11Z,https://github.com/jimutt/spov/
+2026-11-28,energy,EV,A GM EV1 drives again and brings a community together,1,0,waximabbax,2026-11-28T18:00:01Z,https://news.gm.com/home.detail.html/Pages/news/us/en/2026/nov/1116-virtual-safety-engineering-silverado-1500.html
+2026-11-28,energy,EV,Tuffcode open source harness remembers what you do – Memory and Council,1,0,holosticwave,2026-11-28T17:57:57Z,
+2026-11-28,energy,EV,Greatest Ancient Mysteries That No One Has Ever Solved,2,0,Tomte,2026-11-28T17:56:02Z,https://www.thecollector.com/unsolved-ancient-mysteries-archaeology/
+2026-11-28,energy,EV,5.0 Earthquake West of LA,35,4,dboreham,2026-11-28T17:53:53Z,https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive
+2026-11-28,energy,EV,What are you doing while your agents are working?,3,2,Alex-Recall,2026-11-28T17:44:08Z,
+2026-11-28,energy,EV,"Siri chat currently uses one or more requests, even when answered on device",2,0,wronglebowski,2026-11-28T17:06:55Z,https://twitter.com/itspdfu/status/2126710709337948615
+2026-11-28,energy,EV,"Appeal of privacy. When everybody can see everything, what's left to desire?",2,1,pseudolus,2026-11-28T16:38:34Z,https://www.nytimes.com/2026/11/28/style/social-media-privacy-luxury-eroticism.html
+2026-11-28,energy,EV,"Show HN: Armature – take real machines apart, every statement source-checked",1,0,UpWitRish,2026-11-28T16:33:51Z,https://armature-machines.vercel.app
+2026-11-28,energy,EV,OpenAI Somewhat Embeds Good Evaluators,2,0,ianm218,2026-11-28T16:30:19Z,https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators
+2026-11-28,energy,EV,If AI takes every job who will buy things?,44,145,coryalthoff,2026-11-28T16:09:11Z,https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things
+2026-11-28,energy,EV,"Failed Bank Information for United Fidelity Bank, Fsb, Evansville, IN",1,1,everybodyknows,2026-11-28T15:39:07Z,https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb
+2026-11-28,energy,EV,Show HN: Guess a London bus route or a World River from its shape on the map,1,0,laechoppe,2026-11-28T15:30:26Z,https://guess.streetchallenge.uk/
+2026-11-28,energy,EV,Show HN: Using Claude and Codex to beat the original Netflix Prize challenge,1,0,quan,2026-11-28T15:18:30Z,https://mquan.github.io/netflix_challenge/
+2026-11-28,energy,EV,Show HN: Quark – native apps with react. no webview or Chromium,1,1,sinisterMage,2026-11-28T15:02:05Z,https://github.com/project-strange-quark/strange-quark
+2026-11-28,energy,EV,"Show HN: Orion game launcher, one app to rule them all",1,0,sikher06000,2026-11-28T14:52:18Z,https://orion-launcher.com/en/
+2026-11-28,energy,EV,Xpeng Says Its Humanoid Robot Will Cost the Same as an EV,1,0,gmays,2026-11-28T14:33:35Z,https://www.bloomberg.com/news/articles/2026-11-26/xpeng-says-its-humanoid-robot-will-cost-the-same-as-an-ev
+2026-11-28,energy,EV,Show HN: Sync MacroFactor CSV to Obsidian for a Local Food Base Usable with AI,1,0,switchupcb,2026-11-28T14:24:55Z,https://github.com/switchupcb/food
+2026-11-28,energy,EV,Ask HN: Is anyone using Gemini Live (3.8) in scaled production,3,0,aenis,2026-11-28T13:25:08Z,
+2026-11-28,korea,Korea,The Korean streamer's iPhone Duo cracked in real time,1,0,mot2ba,2026-11-28T13:47:50Z,https://www.reddit.com/r/iPhoneDuo/comments/1y7gdu7/the_streamers_iphone_duo_cracked_in_real_time/
+2026-11-28,korea,Korea,"Hackers in China, N Korea using ARTEX AI tool to break into global tech systems",4,0,rbanffy,2026-11-27T21:42:15Z,https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433
+2026-11-28,consumer,retail,A GM EV1 drives again and brings a community together,1,0,waximabbax,2026-11-28T18:00:01Z,https://news.gm.com/home.detail.html/Pages/news/us/en/2026/nov/1116-virtual-safety-engineering-silverado-1500.html
+2026-11-28,consumer,retail,What are you doing while your agents are working?,3,2,Alex-Recall,2026-11-28T17:44:08Z,
+2026-11-28,consumer,retail,"AI Chat Exporter – Export ChatGPT, Claude and Gemini Chats to PDF, Word and MD",1,0,vali_dev,2026-11-28T17:05:57Z,https://chromewebstore.google.com/detail/ai-chat-exporter/ommhdalgmeblbobfapgeomipinhieifo
+2026-11-28,consumer,retail,Show HN: Geography Daily Game Revisited,2,0,proy87,2026-11-28T15:04:33Z,
+2026-11-28,consumer,retail,"Show HN: Orion game launcher, one app to rule them all",1,0,sikher06000,2026-11-28T14:52:18Z,https://orion-launcher.com/en/
+2026-11-28,consumer,retail,Show HN: Sync MacroFactor CSV to Obsidian for a Local Food Base Usable with AI,1,0,switchupcb,2026-11-28T14:24:55Z,https://github.com/switchupcb/food
+2026-11-28,consumer,retail,DoItNow: Daily Tasks and Focus,1,0,OnkarBevinakatt,2026-11-28T09:25:53Z,https://play.google.com/store/apps/details?id=com.afterwards.doitnow&hl=en_US
+2026-11-28,consumer,consumer,What are you doing while your agents are working?,3,2,Alex-Recall,2026-11-28T17:44:08Z,
+2026-11-28,consumer,consumer,"Best Budget GPU for LLM: Buying Used, Consumer, and Older Pro Cards",1,0,peter_d_sherman,2026-11-28T15:35:57Z,https://www.gmicloud.ai/en/blog/best-budget-gpu-llm-used-consumer-cards
+2026-11-28,consumer,consumer,"LA schools block Google's AI features, consider dropping tech giant's products",8,0,Teever,2026-11-28T14:56:01Z,https://apnews.com/article/google-artificial-intelligence-schools-search-engine-lausd-762a613b11bd316384430112cc223ed1
+2026-11-28,consumer,consumer,Ask HN: Who is still worried about copyright issues with AI generated code?,3,3,sonjaqql,2026-11-28T14:53:41Z,
+2026-11-28,consumer,consumer,Ask HN: Is anyone using Gemini Live (3.8) in scaled production,3,0,aenis,2026-11-28T13:25:08Z,
+2026-11-28,consumer,consumer,Audible removes download option for purchased audiobooks,725,300,DeepLogin,2026-11-28T11:51:27Z,https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks
+2026-11-28,consumer,consumer,Show HN: Accurate Models of Microcontrollers,1,0,grog_6,2026-11-28T11:26:36Z,
+2026-11-28,consumer,consumer,Ask HN: How do you maintain APIs,1,3,Nalin_2408,2026-11-28T09:26:24Z,
