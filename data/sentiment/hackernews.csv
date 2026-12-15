@@ -21300,3 +21300,128 @@
 2026-12-14,consumer,consumer,"OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",3,1,greenchair,2026-12-13T17:53:24Z,https://www.reuters.com/business/retail-consumer/openai-will-not-reveal-hardware-device-2026-planned-fortune-reports-2026-12-12/
 2026-12-14,consumer,consumer,Captcha Solving APIaaS,1,0,lilspecter,2026-12-13T11:30:00Z,
 2026-12-14,consumer,consumer,Technical Writers Considered Essential – WriteTheDocs,1,0,thoward37,2026-12-13T07:33:43Z,https://thoward37.me/blog/articles/technical-writers-considered-essential/
+2026-12-15,tech,AI,"Anthropic Has 43,000 Agents for 5,300 Employees",1,0,AliCollins,2026-12-15T09:25:21Z,https://cellcog.ai/blog/anthropic-agent-teams-scaling/
+2026-12-15,tech,AI,Show HN: CLI pomodoro timer for agents to set your focus,1,0,kingo55,2026-12-15T09:24:35Z,https://github.com/kingo55/kettyl
+2026-12-15,tech,AI,Will We All Go Together When We Go?,1,0,Anon84,2026-12-15T09:23:30Z,https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/
+2026-12-15,tech,AI,Distilling 45k AI-detector scans to a 294MB CPU ONNX model (and an INT8 bug),1,0,pablocaeg,2026-12-15T09:23:15Z,https://sloptotal.com/research/distilling-45k-ai-detector-scans-cpu-onnx-2026/
+2026-12-15,tech,AI,AI systems tasked with cyber-attacks can be distracted with video games,1,0,tzmlab,2026-12-15T09:10:34Z,https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong
+2026-12-15,tech,AI,Burnham plans to embed AI across UK public services and economy,2,1,chrisjj,2026-12-15T09:06:41Z,https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology
+2026-12-15,tech,AI,Open-weight models are a powerful check on market leaders,3,0,pretext,2026-12-15T09:00:11Z,https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/
+2026-12-15,tech,AI,Automated Checking of GPU Megakernels with Task Decomposition,1,0,matt_d,2026-12-15T08:36:45Z,https://blog.mlc.ai/2026/12/14/automated-checking-of-gpu-megakernels-with-task-decomposition
+2026-12-15,tech,AI,Ask HN: I'm tired of hearing about what AI will do. What have you done with it?,2,4,razorbeamz,2026-12-15T08:34:17Z,
+2026-12-15,tech,AI,Code Proof for Everybody,2,0,n1ark,2026-12-15T08:15:33Z,https://research.meta.ai/blog/code-proof-for-everybody
+2026-12-15,tech,AI,Cloudflare Signs $8.6B Computing Deal with Top AI Lab,3,1,pavlnovakova,2026-12-15T08:14:37Z,https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab
+2026-12-15,tech,AI,Apple Delays Controversial Watch AI Listening Features Indefinitely,3,2,apparent,2026-12-15T08:13:08Z,https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely
+2026-12-15,tech,AI,Welcome to Interstate 2.0: Driverless Trucking – Kodiak AI,1,1,duck,2026-12-15T08:08:46Z,https://kodiak.ai/news/interstate-2-0-driverless-trucking
+2026-12-15,tech,AI,DPT-3 Verity: A PDF parser that tells you which words it's unsure about,1,1,Sushrutkm,2026-12-15T08:02:38Z,https://landing.ai/news/verity-generally-available
+2026-12-15,tech,AI,I built an MCP server for mitmproxy to let AI agents inspect HTTP traffic,1,0,lups2000,2026-12-15T07:59:17Z,https://github.com/lups2000/mitmproxy-MCP
+2026-12-15,tech,AI,"Show HN: Browser-local bulk product photo resizer (700 images, zero upload)",1,0,joshuayan,2026-12-15T07:58:43Z,https://zenvasko.ai/tools/product-photos/
+2026-12-15,tech,AI,2026 16-AI Virtual Card Billing Matrix and Offline Stripe Decline CLI (MIT),1,0,subrail_oss,2026-12-15T07:54:16Z,https://github.com/subrail-ai/ai-subscription-card-matrix
+2026-12-15,tech,AI,Korea launches free AI agents nationwide,3,1,e12e,2026-12-15T07:52:13Z,https://www.koreajoongangdaily.com/business/korea-launches-free-ai-agents-nationwide/13023255
+2026-12-15,tech,AI,Thoughts on the viability of encrypted security scanning for AI agents?,1,1,mid1110,2026-12-15T07:45:18Z,https://beta.skytalelabs.com/
+2026-12-15,tech,AI,"What's up with copper, and why is it down?",2,0,asterickreads,2026-12-15T07:42:48Z,https://thedailybrief.zerodha.com/p/copper-ai-us-tariffs-prices-falling-mgnrega-rural-employment
+2026-12-15,tech,semiconductor,US to require export licenses for quantum-related tech amid encryption fears,4,0,gmays,2026-12-14T17:52:42Z,https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/
+2026-12-15,tech,semiconductor,SMIC says China trails TSMC by 5 to 6 years due to equipment export controls,4,0,giuliomagnifico,2026-12-14T10:39:46Z,https://www.tomshardware.com/tech-industry/semiconductors/co-founder-of-chinas-leading-chipmaker-says-country-is-now-five-or-six-years-behind-tsmc-collapsing-from-one-year-at-its-best-smic-blames-us-r
+2026-12-15,tech,startup,Show HN: Metafy – Give URLs the preview they deserve,1,0,tbhaxor,2026-12-15T08:48:10Z,https://twitter.com/tbhaxor/status/2132117379769602454
+2026-12-15,tech,startup,San Francisco's Sutro Baths Recreated in Blender by GPT 6.3 Astra,1,0,simonebrunozzi,2026-12-15T08:30:07Z,https://twitter.com/sharifshameem/status/2131470229683548483
+2026-12-15,tech,startup,Terraform Service Restored,3,0,mindcrime,2026-12-15T07:46:41Z,https://twitter.com/HashiCorp/status/2132713234838761828
+2026-12-15,tech,startup,It looks like Oracle VirtualBox is dead and abandoned,12,2,taubek,2026-12-15T07:38:40Z,https://twitter.com/lundukejournal/status/2132701120803786964
+2026-12-15,tech,startup,Global illumination demo in the browser. Built with GPT-6.3 Astra,3,0,bryan0,2026-12-15T06:26:48Z,https://twitter.com/Dimillian/status/2131676819099361417
+2026-12-15,tech,startup,HCP Terraform Restored Service,5,2,shcheklein,2026-12-15T05:52:53Z,https://status.hashicorp.com/incidents/01M9W3KK98B4ENHPNQQ8FFCM7A
+2026-12-15,tech,startup,I'm Climbing Cringe Mountain,3,2,ronaldl93,2026-12-15T03:26:01Z,
+2026-12-15,tech,startup,I faked an internet where humanity died in 2027,6,0,amichail,2026-12-15T01:42:02Z,https://twitter.com/miu21590/status/2132540236404273405
+2026-12-15,tech,startup,I've completely solved JEPA. The multimodal era–is coming. I will open source it,8,0,dingaling911,2026-12-15T01:24:28Z,https://twitter.com/DavidSunok47/status/2132123317746499813
+2026-12-15,tech,startup,Young adults are poor despite every metric which suggests otherwise,46,32,ParentiSoundSys,2026-12-15T01:18:24Z,https://twitter.com/JohannKurtz/status/2077113148524417439
+2026-12-15,tech,startup,GPT-6.3 Astra deciphers writing from hand movement,2,0,bigwheels,2026-12-15T00:39:30Z,https://twitter.com/skalskip92/status/2132156440534270400
+2026-12-15,tech,startup,The Shrinking Half-Life of an Inference Advantage,2,0,matt_d,2026-12-15T00:05:50Z,https://twitter.com/gao_wenyao/status/2132020084352663977
+2026-12-15,tech,startup,Google suspends work with AI data labeling startup Mercor,28,0,mrkn1,2026-12-14T21:58:06Z,https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/
+2026-12-15,tech,startup,"Ask HN: What word to use for ""old"" agents now?",5,8,chfritz,2026-12-14T21:55:17Z,
+2026-12-15,tech,startup,Assange on AI,3,0,masteranza,2026-12-14T21:31:53Z,https://twitter.com/JulianAssange/status/2132478969010171990
+2026-12-15,tech,startup,Has Junhan Sun cracked JEPA?,15,4,bigwheels,2026-12-14T21:26:40Z,https://twitter.com/gocacheme/status/2132418091724533980
+2026-12-15,tech,startup,Show HN: Unc – Moving coding agents to a web app works surprisingly well,3,3,uncooks,2026-12-14T21:04:15Z,https://github.com/uncooks/unc
+2026-12-15,tech,startup,Working for My Computer,3,0,rmason,2026-12-14T20:58:23Z,https://twitter.com/gianfrancopiana/status/2132551879775432832
+2026-12-15,tech,startup,Smell is becoming a file format,3,2,bigwheels,2026-12-14T19:24:11Z,https://twitter.com/thesupermannx/status/2132423602293166327
+2026-12-15,tech,startup,Show HN: The time tracker I spent 3.1k hours on,5,4,dylanhouli,2026-12-14T18:39:20Z,https://www.potatotimer.com/
+2026-12-15,tech,LLM,Crowdmatching for Public Goods – Snowdrift.coop,1,1,lambertsimnel,2026-12-15T08:40:04Z,https://snowdrift.coop/
+2026-12-15,tech,LLM,"What defines Life? ""Agency"" comes close",2,1,go_elmo,2026-12-15T08:36:17Z,https://www.quantamagazine.org/is-life-just-different-20260708/
+2026-12-15,tech,LLM,Go Contributions in the LLM Era,5,1,Hixon10,2026-12-15T06:18:45Z,https://go.dev/blog/llm-era
+2026-12-15,tech,LLM,Show HN: FPGAtor – browser-based Verilog/VHDL FPGA toolchain,4,0,mmaly,2026-12-15T04:58:05Z,https://fpgator.com
+2026-12-15,tech,LLM,Llama.cpp vs. Ollama: measured on the same 8 GB AMD GPU,3,0,d3vl0pr,2026-12-15T04:14:43Z,https://kextcache.com/llama-cpp-vs-ollama/
+2026-12-15,tech,LLM,"Ppsspp 2.0 – XMB, LLE and more",1,0,AlenaSato,2026-12-15T03:18:15Z,https://www.ppsspp.org/news/release-2.0/
+2026-12-15,tech,LLM,Three LLM inflection points in twelve months,2,0,andai,2026-12-15T01:17:56Z,https://simonwillison.net/2026/Nov/24/llm-inflection-points/
+2026-12-15,tech,LLM,Proton Launches open source Lumo Code zero knowledge coding agent,7,0,NordStreamYacht,2026-12-15T00:58:23Z,https://proton.me/blog/lumo-code-api
+2026-12-15,tech,LLM,How US and Chinese LLMs Build on Each Other,1,0,onmysofa,2026-12-15T00:32:13Z,https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on
+2026-12-15,tech,LLM,Forge – LLVM replacement written in Rust,3,0,anematode,2026-12-15T00:14:59Z,https://github.com/0xtlt/forge
+2026-12-15,tech,LLM,"Rediscovering the rete ovarii, a secret auxiliary structure to the ovary",3,0,Eridanus2,2026-12-14T23:41:52Z,https://pmc.ncbi.nlm.nih.gov/articles/PMC11922502/
+2026-12-15,tech,LLM,How do you handle rate limits when pulling market data from many exchanges?,1,0,Crocodiliean,2026-12-14T23:31:22Z,https://www.exchengine.com/
+2026-12-15,tech,LLM,Go Contributions in the LLM Era,13,0,arccy,2026-12-14T22:10:34Z,https://go.dev/blog/llm-era
+2026-12-15,tech,LLM,Show HN: Unc – Moving coding agents to a web app works surprisingly well,3,3,uncooks,2026-12-14T21:04:15Z,https://github.com/uncooks/unc
+2026-12-15,tech,LLM,Show HN: LedaChat – Open-source ManyChat alt with MCP,2,0,mikareyes,2026-12-14T20:53:16Z,https://www.ledachat.com
+2026-12-15,tech,LLM,How Can I Prove This Wasn't Written by an LLM?,4,0,Tomte,2026-12-14T20:52:31Z,https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm/
+2026-12-15,tech,LLM,Webcam Can Read What You Write Without Seeing the Paper (No LLM Required) [pdf],2,0,mrkn1,2026-12-14T20:43:08Z,https://rtcl.eecs.umich.edu/rtclweb/assets/publications/2025/ccs25-huang.pdf
+2026-12-15,tech,LLM,Show HN: Microstacks – Compose containers like a filesystem,2,0,athakwani,2026-12-14T20:31:22Z,https://github.com/microstacks/shell
+2026-12-15,tech,LLM,A stable coin-sized helicopter design with sufficient lift for autonomy,4,0,gnabgib,2026-12-14T19:41:34Z,https://pubmed.ncbi.nlm.nih.gov/43171481/
+2026-12-15,tech,LLM,KV-Cartridge – Plug-and-play KV-cache modules for LLMs (up to 8.85x TTFT),3,0,gettsw,2026-12-14T19:39:46Z,https://github.com/gettsw/kv-cartridge
+2026-12-15,tech,robotics,The Rise of the Robots,1,0,infiagggggggggg,2026-12-15T01:16:04Z,https://discuss.google.dev/t/trusted-automation-with-google-antigravity-scaling-secure-finance-integrations-from-40-days-to-5/383313
+2026-12-15,tech,robotics,Reflection Robotics' new model aims to one-shot electronics manufacturing,2,0,gmays,2026-12-14T21:57:02Z,https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/
+2026-12-15,tech,robotics,"Robots will rule the battlefield, says Ukraine's former defense minister",3,0,theanonymousone,2026-12-14T13:34:36Z,https://www.politico.eu/article/robots-rule-battlefield-ukraine-former-defense-minister-mykhailo-fedorov/
+2026-12-15,finance,stock market,How I Predicted the AI Stock Market Crash Back in 2024 Down to the Week,3,0,austinallegro,2026-12-14T18:16:52Z,https://www.trevornestor.com/post/how-i-predicted-the-stock-market-crash-in-2024-down-to-the-week
+2026-12-15,finance,inflation,Three LLM inflection points in twelve months,2,0,andai,2026-12-15T01:17:56Z,https://simonwillison.net/2026/Nov/24/llm-inflection-points/
+2026-12-15,finance,inflation,"Show HN: Inflation Town – how money,supply and policy drive inflation",9,0,pankajti,2026-12-14T23:51:55Z,https://noisehuntlab.com/lab/inflation-town/
+2026-12-15,finance,inflation,The Austerity Economy Is Coming,3,2,paulpauper,2026-12-14T19:17:08Z,https://www.theatlantic.com/ideas/2026/12/shopping-inflation-consumers-retailers/689563/
+2026-12-15,finance,inflation,NemesIIS 2 Sorry ransomware a loader hit sensors 6h before the first infection,2,0,noktec,2026-12-14T09:36:51Z,https://www.lupovis.io/blog/nemesiis-sorry-ransomware-loader
+2026-12-15,finance,interest rate,Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt,5,1,petethomas,2026-12-14T23:22:39Z,https://www.bloomberg.com/news/articles/2026-12-14/terawulf-offers-5-25-billion-junk-bond-for-anthropic-ai-project
+2026-12-15,finance,interest rate,China launches new internet satellite group,1,0,gvieri,2026-12-14T21:40:34Z,https://english.news.cn/20261214/d2400e73388d47eb9a2e1bb6ee0f0fd0/c.html
+2026-12-15,finance,interest rate,Show HN: The time tracker I spent 3.1k hours on,5,4,dylanhouli,2026-12-14T18:39:20Z,https://www.potatotimer.com/
+2026-12-15,finance,interest rate,The New Space Race Is Over Who Can Switch Off Satellite Internet,7,0,hn_acker,2026-12-14T17:36:32Z,https://www.lawfaremedia.org/article/the-new-space-race-is-over-who-can-switch-off-satellite-internet
+2026-12-15,finance,interest rate,Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT),5,0,bookernath,2026-12-14T16:26:53Z,https://github.com/runtypelabs/rsim
+2026-12-15,finance,interest rate,Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web,71,40,4architmehta,2026-12-14T15:50:47Z,
+2026-12-15,finance,recession,Show HN: Rsim – Rust CLI for simulating changes to agents quickly (MIT),5,0,bookernath,2026-12-14T16:26:53Z,https://github.com/runtypelabs/rsim
+2026-12-15,finance,recession,Base Model Reversion – Can you recover a base model from its chat model?,3,0,goatley,2026-12-14T16:11:53Z,https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model
+2026-12-15,energy,EV,Evidence from Scaling Agents at Anthropic,4,0,opwizardx,2026-12-15T08:52:19Z,https://www.anthropic.com/institute/scaling-agents
+2026-12-15,energy,EV,Ask HN: I'm tired of hearing about what AI will do. What have you done with it?,2,4,razorbeamz,2026-12-15T08:34:17Z,
+2026-12-15,energy,EV,Code Proof for Everybody,2,0,n1ark,2026-12-15T08:15:33Z,https://research.meta.ai/blog/code-proof-for-everybody
+2026-12-15,energy,EV,BYD's 5-minute EV chargers are coming to the UK,3,0,cisc,2026-12-15T07:21:29Z,https://electrek.co/2026/12/14/byd-5-minute-ev-chargers-are-coming-to-the-uk/
+2026-12-15,energy,EV,Tuning evaluation metrics to your agent's domain,2,0,axis_official,2026-12-15T05:12:29Z,https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/
+2026-12-15,energy,EV,HN: I research expired domains before buying them,1,0,gsngsn,2026-12-15T04:44:09Z,
+2026-12-15,energy,EV,Everything New in iOS 27.3,2,0,smn1234,2026-12-15T04:20:33Z,https://www.macrumors.com/guide/ios-27-3-features/
+2026-12-15,energy,EV,Claude Code v2.1.347 adds /eval-builder and blocks destructive rm on home dirs,1,0,joexov,2026-12-15T03:27:20Z,https://github.com/anthropics/claude-code/releases/tag/v2.1.347
+2026-12-15,energy,EV,I'm Climbing Cringe Mountain,3,2,ronaldl93,2026-12-15T03:26:01Z,
+2026-12-15,energy,EV,One of the most critical Windows vulnerabilities ever keeps getting hammered,2,0,pierreneter,2026-12-15T02:56:23Z,https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/
+2026-12-15,energy,EV,Young adults are poor despite every metric which suggests otherwise,46,32,ParentiSoundSys,2026-12-15T01:18:24Z,https://twitter.com/JohannKurtz/status/2077113148524417439
+2026-12-15,energy,EV,Ask HN: Is the VDI Dead?,1,1,flower_dance,2026-12-15T00:06:37Z,
+2026-12-15,energy,EV,"Ask HN: Finish my Msc to delay unemployment, or keep trying to find a job?",1,0,paiva01,2026-12-14T23:09:28Z,
+2026-12-15,energy,EV,Designing Resilient Event-Driven Pipelines in 2026,2,0,levicanskij,2026-12-14T22:49:58Z,https://soargram.io/content/555759224
+2026-12-15,energy,EV,New isotopic measurements of spherules recovered from the Pacific Ocean,1,0,luispa,2026-12-14T22:09:18Z,https://avi-loeb.medium.com/discovery-of-isotopic-evidence-for-materials-from-outside-the-solar-system-at-the-site-of-an-504218a890fc
+2026-12-15,energy,EV,Ask HN: Alternatives to cost-surging DreamHost,2,7,AuthorizedCust,2026-12-14T21:54:13Z,
+2026-12-15,energy,EV,Ask HN: Why are there no more unforgetable movies?,4,13,bibryam,2026-12-14T21:47:29Z,
+2026-12-15,energy,EV,Show HN: PowerConnectCli – CLI config tool for Dell PowerConnect 28xx switches,3,0,Nefarius,2026-12-14T21:16:27Z,https://github.com/nefarius/PowerConnectCli
+2026-12-15,energy,EV,Show HN: Unc – Moving coding agents to a web app works surprisingly well,3,3,uncooks,2026-12-14T21:04:15Z,https://github.com/uncooks/unc
+2026-12-15,energy,EV,Show HN: Use the Claude/Codex dictation you pay for in every Windows app,2,0,svenmaibaum,2026-12-14T20:49:41Z,https://github.com/maystudios/Transcribber
+2026-12-15,korea,Korea,Korea launches free AI agents nationwide,3,1,e12e,2026-12-15T07:52:13Z,https://www.koreajoongangdaily.com/business/korea-launches-free-ai-agents-nationwide/13023255
+2026-12-15,korea,Korea,"South Korea launches 'AI for all' service, subsidizing access until 2030",2,0,anigbrowl,2026-12-14T18:40:26Z,https://www.techflowpost.com/en-US/newsletter/149725/south-korea-ai-for-all-free-ai-agents-2030
+2026-12-15,korea,Kakao,"Most of Us Are GPU Poor, but We Try Not to Lose Hope",1,0,HermanMartinus,2026-12-15T08:43:04Z,https://kaka.bearblog.dev/most-of-us-are-gpu-poor-but-we-try-not-to-lose-hope/
+2026-12-15,consumer,retail,"ByteDance, Alibaba, Tencent place $35B worth of Nvidia chip orders [Oct 2026]",3,0,frostbyte64,2026-12-15T06:52:54Z,https://www.reuters.com/business/retail-consumer/bytedance-alibaba-tencent-place-over-35-billion-worth-nvidia-chip-orders-2026-10-20/
+2026-12-15,consumer,retail,The Austerity Economy Is Coming,3,2,paulpauper,2026-12-14T19:17:08Z,https://www.theatlantic.com/ideas/2026/12/shopping-inflation-consumers-retailers/689563/
+2026-12-15,consumer,retail,aha! Insight (1974),2,1,bookofjoe,2026-12-14T18:54:31Z,https://archive.org/details/ahaahainsight00gard
+2026-12-15,consumer,retail,Show HN: The time tracker I spent 3.1k hours on,5,4,dylanhouli,2026-12-14T18:39:20Z,https://www.potatotimer.com/
+2026-12-15,consumer,retail,Show HN: IQ-Stream – Resumable LLM token streams held only in memory,1,0,valerione,2026-12-14T16:12:13Z,https://iq-stream.dev/blog/iq-stream-1-0-release/
+2026-12-15,consumer,retail,Show HN: ApkStudio – Android Studio running on an Android phone,2,1,gruesome,2026-12-14T16:01:11Z,https://play.google.com/store/apps/details?id=tech.ula.apkstudio&hl=en_US
+2026-12-15,consumer,retail,Context Language Models with Rulin Shao – Weaviate Podcast #153,1,0,CShorten,2026-12-14T15:08:33Z,
+2026-12-15,consumer,retail,"Show HN: Loom Timeline, an interactive timeline and dependency graph for Marvel",2,1,specy,2026-12-14T13:56:11Z,https://loom-timeline.specy.app/titles/avengers-doomsday-2026
+2026-12-15,consumer,retail,Show HN: ChatFerret – local full-text search for your claude.ai history,2,0,romanbsd,2026-12-14T13:02:33Z,https://chromewebstore.google.com/detail/chatferret-for-claude/gacjadenodncepoklfoblmgomhlniklk
+2026-12-15,consumer,consumer,"ByteDance, Alibaba, Tencent place $35B worth of Nvidia chip orders [Oct 2026]",3,0,frostbyte64,2026-12-15T06:52:54Z,https://www.reuters.com/business/retail-consumer/bytedance-alibaba-tencent-place-over-35-billion-worth-nvidia-chip-orders-2026-10-20/
+2026-12-15,consumer,consumer,Ask HN: What are your thoughts on paid vs. free trial for consumer AI product?,1,0,bansalvip,2026-12-15T06:07:59Z,
+2026-12-15,consumer,consumer,StubHub changes its terms to make it harder for customers to dispute policies,1,0,ceejayoz,2026-12-14T23:59:15Z,https://www.nbcnews.com/business/consumer/stubhub-alters-terms-arbitration-policies-rcna614599
+2026-12-15,consumer,consumer,An IBM explaining some of the security vectors to consider with agents [video],3,1,SamInTheShell,2026-12-14T23:20:49Z,https://www.youtube.com/watch?v=8CGOcXDFyls
+2026-12-15,consumer,consumer,Synthetic Consumers Are Not Fake Humans,1,0,Anon84,2026-12-14T23:07:26Z,https://researchworld.com/articles/synthetic-consumers-are-not-fake-humans
+2026-12-15,consumer,consumer,Show HN: Unc – Moving coding agents to a web app works surprisingly well,3,3,uncooks,2026-12-14T21:04:15Z,https://github.com/uncooks/unc
+2026-12-15,consumer,consumer,The Austerity Economy Is Coming,3,2,paulpauper,2026-12-14T19:17:08Z,https://www.theatlantic.com/ideas/2026/12/shopping-inflation-consumers-retailers/689563/
+2026-12-15,consumer,consumer,Ask HN: How would you build a technical benchmark for your product?,1,0,nitishr,2026-12-14T18:39:59Z,
+2026-12-15,consumer,consumer,Show HN: IQ-Stream – Resumable LLM token streams held only in memory,1,0,valerione,2026-12-14T16:12:13Z,https://iq-stream.dev/blog/iq-stream-1-0-release/
+2026-12-15,consumer,consumer,Show HN: Biology Software Online,2,2,the__alchemist,2026-12-14T15:20:25Z,https://athanortools.com/
+2026-12-15,consumer,consumer,Ask HN: What questions are you asking yourself?,2,0,joddystreet,2026-12-14T14:49:25Z,
+2026-12-15,consumer,consumer,Technical Writers Considered Essential,14,2,taubek,2026-12-14T14:16:40Z,https://thoward37.me/blog/articles/technical-writers-considered-essential/
+2026-12-15,consumer,consumer,Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg,46,1,gnawbit,2026-12-14T14:10:09Z,https://github.com/gnawbit/tabretake
+2026-12-15,consumer,consumer,Ask HN: What are you doing for home NAS?,13,27,ramijames,2026-12-14T12:46:36Z,
+2026-12-15,consumer,consumer,Russia considers limit on foreign internet traffic,4,0,cnr,2026-12-14T09:44:51Z,https://meduza.io/en/news/2026/12/14/russia-considers-50-gigabyte-limit-on-foreign-internet-traffic-with-extra-charges-for-exceeding-it-kommersant-reports
